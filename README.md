@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hey there — I'm ayuutama41 👋
 
-<!--
-**ayuutama41/ayuutama41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test suites that fail for the right reason. Based in BSD City.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 Maintaining small utilities and automation scripts
+- 🤝 Open to open-source issues and pull requests
+- 📖 Reading RFCs and standard library source code
+- ⚡ Fun fact: best fixes happen after a short walk
+- ✨ Pragmatic code over hype
+
+![FLUTTER](https://img.shields.io/badge/FLUTTER-ec4899?style=for-the-badge) ![RIVERPOD](https://img.shields.io/badge/RIVERPOD-ec4899?style=for-the-badge) ![ISAR](https://img.shields.io/badge/ISAR-ec4899?style=for-the-badge) ![DART](https://img.shields.io/badge/DART-ec4899?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayuutama41&theme=radical" alt="ayuutama41 GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayuutama41&theme=radical" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=ayuutama41&theme=radical&hide_border=true&background=0D1117&ring=ec4899&fire=ec4899&currStreakLabel=ec4899" alt="ayuutama41 streak" />
+
+#### Currently
+
+- 🎧 one playlist on repeat during long refactors
+- ☕ dialing in the morning pour-over
+- 🌙 late-night side projects when the logs are quiet
+
+---
+
+![Followers](https://img.shields.io/github/followers/ayuutama41?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40AYUUTAMA41-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayuutama41)
+
+<sub>Thanks for stopping by — say hi if something here is useful.</sub>
